@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.2](https://github.com/AvdienkoSergey/modelpact-agent/compare/v1.1.1...v1.1.2) (2026-12-06)
+
+
+### Build System
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#12](https://github.com/AvdienkoSergey/modelpact-agent/issues/12)) ([63f3899](https://github.com/AvdienkoSergey/modelpact-agent/commit/63f38995264ddd2b1b222d6fa9d8ccc028bcf32c))
+* **deps-dev:** bump the dev-dependencies group across 1 directory with 7 updates ([#11](https://github.com/AvdienkoSergey/modelpact-agent/issues/11)) ([85edad3](https://github.com/AvdienkoSergey/modelpact-agent/commit/85edad35effd88c677dd143b5f908bf18f0bb4ec))
+
 ## [1.1.1](https://github.com/AvdienkoSergey/modelpact-agent/compare/v1.1.0...v1.1.1) (2026-09-12)
 
 
