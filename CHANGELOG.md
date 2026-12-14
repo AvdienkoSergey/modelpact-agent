@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.3](https://github.com/AvdienkoSergey/modelpact-agent/compare/v1.1.2...v1.1.3) (2026-12-14)
+
+
+### Build System
+
+* **deps-dev:** bump the dev-dependencies group with 5 updates ([96c0a44](https://github.com/AvdienkoSergey/modelpact-agent/commit/96c0a44582170fabc3faf5da23b0b843de3876c0))
+* **deps-dev:** bump the dev-dependencies group with 5 updates ([ba4fd76](https://github.com/AvdienkoSergey/modelpact-agent/commit/ba4fd76174cc80aa963711dd714e8f4418bd0dcd))
+
 ## [1.1.2](https://github.com/AvdienkoSergey/modelpact-agent/compare/v1.1.1...v1.1.2) (2026-12-06)
 
 
